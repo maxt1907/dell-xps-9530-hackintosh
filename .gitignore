@@ -1,0 +1,26 @@
+# OpenCore logs
+opencore-*.txt
+boot.log
+*.log
+
+# macOS junk
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.AppleDouble
+__MACOSX/
+
+# Windows junk
+Thumbs.db
+desktop.ini
+*Zone.Identifier
+*:Zone.Identifier
+
+# Editor / Backup
+*~
+*.swp
+*.swo
+.*.swp
