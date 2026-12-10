@@ -38,7 +38,7 @@ Do not update — the WhateverXe WindowServer/graphics patch is pinned to this e
 
 ## Currently in progress
 
-- Audio output
+- Audio output (see branch [audio](https://github.com/maxt1907/dell-xps-9530-hackintosh/tree/audio))
 
 ## Boot arguments
 
