@@ -63,7 +63,7 @@ use whichever your kexts match.
 - [Acidanthera](https://github.com/acidanthera) — OpenCore, Lilu, VirtualSMC, WhateverGreen, AppleALC
 - [OpenIntelWireless](https://github.com/OpenIntelWireless) — itlwm / Intel Wi-Fi
 - [USBToolBox](https://github.com/USBToolBox) — USB port mapping
-
+- [SimpleHDA](https://github.com/laobamac/SimpleHDA) - Audio support on Tahoe 
 ## License
 
 Configuration files (config.plist, SSDTs): MIT — see LICENSE.
