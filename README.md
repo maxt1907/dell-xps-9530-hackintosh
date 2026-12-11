@@ -16,19 +16,20 @@ Do not update — the WhateverXe WindowServer/graphics patch is pinned to this e
 | Model | Dell XPS 15 9530 (2023) |
 | CPU | Intel Core i7-13700H (Raptor Lake-H) |
 | iGPU | Intel Iris Xe, device ID `0xA7A0` |
-| dGPU | NVIDIA RTX (powered off — no macOS driver) |
+| dGPU | NVIDIA RTX 4050 (powered off) |
 | Display | 3456×2160 OLED, eDP with **DSC** (Display Stream Compression) |
-| WiFi | Intel AX211 |
-| Audio | not working yet |
+| WiFi | Intel AX211 (Wifi+Bt)|
+| Audio | Realtek ALC 289 |
 
 ## What's working
 
 - ✅ Graphics acceleration with Metal 2 on the internal OLED (native 3456×2160 / HiDPI)
 - ✅ USB (mapped with USBToolBox)
+- ✅ Battery level and charging info
+- ✅ Audio support (alcid=93, Mic input currently not working)
 
 ## What's not working
 
-- ❌ Audio output
 - ❌ Stable wireless connection
 - ❌ Sleep / wake
 - ❌ OLED brightness control (may be fixable with `-wex-edp-auxbl` + SSDT-PNLF — not tested yet)
@@ -36,10 +37,9 @@ Do not update — the WhateverXe WindowServer/graphics patch is pinned to this e
 - ❌ Thunderbolt
 - ❌ NVIDIA GPU (no macOS driver)
 
-## Currently in progress
+## Currently in progress (Roadmap)
 
-- Audio output (see branch [audio](https://github.com/maxt1907/dell-xps-9530-hackintosh/tree/audio))
-
+- Stable wifi/bluetooth support 
 ## Boot arguments
 
 - `-allow3d -disablegfxfirmware` — required by WhateverXe
